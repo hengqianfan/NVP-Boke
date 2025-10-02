@@ -1,3 +1,7 @@
+# NVP 忽略目录
+.vitepress/dist/
+vitepress/cache/
+
 # Logs
 logs
 *.log
